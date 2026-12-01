@@ -17,3 +17,7 @@ These were saved into a separate subfolder along with their annotation files.
 **Model training and testing:** In the MATLAB environment, a script was run to split the images into 3 subsets: **Train (598 images), Validate (80 images), and Test (119 images)**. The **YOLOv4 pre-trained model**, available as an add-on from MathWorks, was chosen for training the model with the labeled images using a MATLAB script. A script was run in the MATLAB environment that supplied an unlabeled image set as the input to the trained model and extracted images labeled by the model based on its knowledge. 
 
 
+**Dataset links:**
+PMID2019 Dataset:
+a.	https://github.com/joanconquerlee/PMID2019
+b.	https://drive.google.com/drive/folders/1k8xGkoWvIg1EaOLcrQu3MKRp_Dq0uC_p
